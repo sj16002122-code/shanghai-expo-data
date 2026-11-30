@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T09:00:00+08:00",
+  "updatedAt": "2026-11-30T09:00:00+08:00",
   "sources": [
     {
       "name": "国家会展中心（上海）官方排期",
@@ -19,35 +19,6 @@
     }
   ],
   "events": [
-    {
-      "title": "中国国际纺织机械展览会暨ITMA亚洲展览会",
-      "venue": "国家会展中心（上海）",
-      "startDate": "2026-11-20",
-      "endDate": "2026-11-24",
-      "topics": [
-        "纺织机械",
-        "工业自动化",
-        "智能制造",
-        "工业纺织"
-      ],
-      "sourceUrl": "https://www.neccsh.com/cecsh/exhibitioninfo/exhibitionlist.jspx?orderByStr=26&v=1",
-      "registrationUrl": "https://itmaasiacitme.ciec.com.cn/public/visitor/index?channel=WEB"
-    },
-    {
-      "title": "上海国际工程机械、建材机械、矿山机械、工程车辆及设备博览会（bauma CHINA）",
-      "venue": "上海新国际博览中心",
-      "startDate": "2026-11-24",
-      "endDate": "2026-11-27",
-      "topics": [
-        "工程机械",
-        "矿山机械",
-        "工程车辆",
-        "智能制造",
-        "工业供应链"
-      ],
-      "sourceUrl": "https://www.sniec.net/visit_exhibition.php?month=2026-11",
-      "registrationUrl": "https://bm.b-china.cn/"
-    },
     {
       "title": "上海国际汽车零配件、维修检测诊断设备及服务用品展览会（Automechanika Shanghai）",
       "venue": "国家会展中心（上海）",
@@ -75,8 +46,7 @@
         "储能",
         "工业基础设施"
       ],
-      "sourceUrl": "https://www.cdc-expo.com/CDCE/Idx/simp",
-      "registrationUrl": "https://www.cdc-expo.com/CDCE/visitor/Quickreg/simp/"
+      "sourceUrl": "https://www.cdc-expo.com/CDCE/Idx/simp"
     },
     {
       "title": "上海国际冶金工业 / 钢管 / 合金材料 / 金属线材 / 铸造、压铸、锻造及热处理展览会（MTM EXPO）",
