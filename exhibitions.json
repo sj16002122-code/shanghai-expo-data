@@ -1,1 +1,67 @@
-{"updatedAt":"2026-12-07T09:00:00+08:00","sources":[{"name":"国家会展中心（上海）官方排期","url":"https://www.neccsh.com/cecsh/exhibitioninfo/exhibitioncalendar.jspx?year=2026"},{"name":"上海新国际博览中心官方日程","url":"https://www.sniec.net/visit_exhibition.php"},{"name":"上海世博展览馆官方排期","url":"https://www.shexpocenter.com/zlxx/"},{"name":"上海市会展业公共信息服务平台（交叉校验）","url":"https://expo.sww.sh.gov.cn/browser/search-entp-index.jspx?code=SEARCH"}],"events":[{"title":"中国国际轴承及其专用装备展览会","venue":"国家会展中心（上海）","startDate":"2026-12-09","endDate":"2026-12-12","topics":["轴承","专用装备","机械零部件","智能制造"],"sourceUrl":"https://www.bearingfair.cn/","registrationUrl":"https://www.bearingfair.cn/index.php/Visitor/index"},{"title":"亚洲绿色工厂设计、建设及厂务展览会 / 上海洁净技术与设备展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["绿色工厂","洁净技术","智能运维","高端制造"],"sourceUrl":"https://scte-cn.com/","registrationUrl":"https://shzy.expo2c.com/web-reg-server/pc/vistor-register.html?EID=E0000000205&cid=&ctid=1&orgnum=1066&pid=917&target=1&version=1"},{"title":"亚洲保温展（TIM Expo）","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["保温材料","工业节能","新材料","工业设备"],"sourceUrl":"https://timexpochina.com/","registrationUrl":"https://shzy.expo2c.com/web-reg-server/pc/vistor-register.html?EID=E0000000207&cid=663&ctid=21&orgnum=1066&pid=918&target=1&version=1"},{"title":"第五届EESA储能展","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["储能","智能制造","工业供应链","低空产业技术"],"sourceUrl":"https://www.eesaexpo.com/zh/home"},{"title":"上海国际先进轨道交通技术展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["轨道交通","车辆零部件","通信信号","工业供应链"],"sourceUrl":"https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=43f47acb-3c8e-47fd-b288-9b166b9b40dc"},{"title":"上海国际数据中心液冷技术展览会 / 热管理材料技术展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["数据中心","液冷","热管理材料","人工智能"],"sourceUrl":"https://www.sniec.net/visit_exhibition.php?month=2026-12"},{"title":"上海国际超节点产业链展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["人工智能","算力","数据中心","产业链"],"sourceUrl":"https://www.sniec.net/visit_exhibition.php?month=2026-12"},{"title":"上海国际涂料、油墨、胶粘剂及表面处理展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["化工","新材料","表面处理","工业制造"],"sourceUrl":"https://www.sniec.net/visit_exhibition.php?month=2026-12"},{"title":"上海国际半导体材料、元器件及光通信技术展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["半导体","电子元器件","光通信","智能制造"],"sourceUrl":"https://www.sniec.net/visit_exhibition.php?month=2026-12"},{"title":"上海国际非织造材料及土工合成材料展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["工业纺织","非织造材料","土工材料","新材料"],"sourceUrl":"https://www.sniec.net/visit_exhibition.php?month=2026-12"},{"title":"上海国际蒸发及结晶技术设备展览会 / 垃圾焚烧发电暨固废处理技术展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["化工装备","蒸发结晶","固废处理","工业环保"],"sourceUrl":"https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=afb67119-d5bb-4ebe-9655-0da83d7d2930"},{"title":"上海国际燃烧热能产业展览会 / 热泵精馏展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["热能","热泵","工业设备","化工"],"sourceUrl":"https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=59ae64b1-75e2-4402-8c3f-b3513470ae8a"},{"title":"上海国际泡沫材料技术工业展览会（Interfoam China）","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["泡沫材料","新材料","工业制造"],"sourceUrl":"https://www.sniec.net/visit_exhibition.php?month=2026-12"},{"title":"上海国际智慧口岸科技装备展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["智慧口岸","物流装备","自动化","供应链"],"sourceUrl":"https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=67e94a85-dc5e-4599-ab9f-d92ab53d2b8f"},{"title":"上海国际人形机器人与机器人全产业链展览会","venue":"上海新国际博览中心","startDate":"2026-12-09","endDate":"2026-12-11","topics":["人形机器人","机器人","核心零部件","智能制造"],"sourceUrl":"https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2d2b3302-7224-4939-8022-b74edff681f7"},{"title":"第十七届上海紧固件专业展暨汽车紧固件展（FES 2027）","venue":"国家会展中心（上海）","startDate":"2027-03-03","endDate":"2027-03-05","topics":["紧固件","汽车紧固件","制造装备","金属线材","检测技术","工业供应链"],"sourceUrl":"https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=21c1e6d5-d6a3-4a1f-8212-45fdfe83a819","registrationUrl":"https://register.fastenerexpo.cn/WAP"}]}
+{
+  "updatedAt": "2026-12-14T09:00:00+08:00",
+  "sources": [
+    {
+      "name": "国家会展中心（上海）官方排期",
+      "url": "https://www.neccsh.com/cecsh/exhibitioninfo/exhibitioncalendar.jspx?year=2026"
+    },
+    {
+      "name": "上海新国际博览中心官方日程",
+      "url": "https://www.sniec.net/visit_exhibition.php"
+    },
+    {
+      "name": "上海世博展览馆官方排期",
+      "url": "https://www.shexpocenter.com/zlxx/"
+    },
+    {
+      "name": "上海市会展业公共信息服务平台（交叉校验）",
+      "url": "https://expo.sww.sh.gov.cn/browser/search-entp-index.jspx?code=SEARCH"
+    }
+  ],
+  "events": [
+    {
+      "title": "第十七届上海紧固件专业展暨汽车紧固件展（FES 2027）",
+      "venue": "国家会展中心（上海）",
+      "startDate": "2027-03-03",
+      "endDate": "2027-03-05",
+      "topics": [
+        "紧固件",
+        "汽车紧固件",
+        "制造装备",
+        "金属线材",
+        "检测技术",
+        "工业供应链"
+      ],
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=21c1e6d5-d6a3-4a1f-8212-45fdfe83a819",
+      "registrationUrl": "https://register.fastenerexpo.cn/WAP"
+    },
+    {
+      "title": "2027慕尼黑上海机器人及自动化技术展览会（automatica Shanghai）",
+      "venue": "上海新国际博览中心",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-10",
+      "topics": [
+        "机器人",
+        "工业自动化",
+        "工业人工智能",
+        "智能制造"
+      ],
+      "sourceUrl": "https://www.automatica-sh.com.cn/",
+      "registrationUrl": "https://visitor.automatica-sh.com.cn/reg/verify?audienceCategoryId=100886135123973&exhibitionId=99132236128261&lang=cn&projectId=99131599810565&trackId=MD101929247498245"
+    },
+    {
+      "title": "2027慕尼黑激光与光电中国展",
+      "venue": "上海新国际博览中心",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-10",
+      "topics": [
+        "激光",
+        "光电",
+        "半导体",
+        "智能制造"
+      ],
+      "sourceUrl": "https://world-of-photonics-china.com.cn/",
+      "registrationUrl": "https://visitor.world-of-photonics-china.com.cn/reg/verify?audienceCategoryId=84986290839557&exhibitionId=84981649514501&lang=cn&projectId=84974925262853&trackId=MD92769790263301"
+    }
+  ]
+}
